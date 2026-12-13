@@ -13,3 +13,6 @@ Static site, no build step. Photographs still in copyright are not reproduced; e
 
 `build/` holds the pipeline: `parse.py` reads the draft, `corrections.py` lists every fact correction,
 `works.py` holds the verified key works, and `build2.py` writes `data.js`.
+
+The second fact-check (December 2026) lives in `build/factcheck2.js`, not in the Python files. After
+`build2.py`, run `node build/factcheck2.js` from the repo root to apply it to `data.js`.
